@@ -21,7 +21,6 @@ class $modify(copyIcons, ProfilePage) {
 		if (!Mod::get()->getSettingValue<bool>("enable")) return; // if soft toggled
 
 		if(auto leftMenu = m_mainLayer->getChildByID("left-menu")) {
-			
 			// copy button
 			auto cSprite = ButtonSprite::create("Copy");
 			cSprite->setScale(0.5f);
